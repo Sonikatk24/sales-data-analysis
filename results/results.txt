@@ -1,0 +1,47 @@
+Orders: 3000   Units: 7283   Revenue: Rs. 16,054,804   Avg order value: Rs. 5,352
+
+== Monthly revenue (Rs.) ==
+               revenue  mom_growth_%
+order_date                          
+2026-01    1,280,184.3           NaN
+2026-02    1,133,381.4         -11.5
+2026-03    1,162,980.9           2.6
+2026-04    1,476,319.7          26.9
+2026-05    1,033,219.6         -30.0
+2026-06    1,127,241.2           9.1
+2026-07    1,473,111.5          30.7
+2026-08    1,123,304.5         -23.7
+2026-09    1,403,711.9          25.0
+2026-10    2,424,447.0          72.7
+2026-11    2,416,901.8          -0.3
+
+== By category ==
+               revenue  orders  avg_order
+category                                 
+Electronics 10,900,473     593     18,382
+Home         2,243,568     415      5,406
+Clothing     1,973,541     751      2,628
+Groceries      615,900     925        666
+Books          321,322     316      1,017
+
+== By region ==
+           revenue  share_%
+region                     
+South  5,764,487.3     35.9
+North  4,212,371.5     26.2
+West   3,429,994.7     21.4
+East   2,647,950.4     16.5
+
+== Discount vs units per order ==
+          orders  avg_units  avg_revenue
+discount                                
+0.00        1157       2.01     4,519.21
+0.05         567       2.38     5,057.72
+0.10         641       2.63     6,002.43
+0.15         321       2.78     5,638.82
+0.20         314       3.28     7,327.16
+
+Best month: 2026-10 (Rs. 2,424,447); weakest month: 2026-05 (Rs. 1,033,220)
+Top category: Electronics (67.9% of revenue)
+Top region: South (35.9% of revenue)
+Correlation (discount vs units per order): 0.32
